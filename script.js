@@ -1,7 +1,9 @@
-const WHATSAPP_NUMBER = "2347063702171";
-const PAGE_SIZE = 8;
+const WHATSAPP_NUMBER = "2348037142256";
+const PAGE_SIZE = 12;
 
 const products = [
+  {id:'iphone-18-pro-max', name:'iPhone 18 Pro Max', brand:'Apple', collection:'iPhone', tag:'Featured', image:'images/apple-iphone18-pro-front-back.jpg', description:'Ask about the flagship model, storage, colours and current price.'},
+  {id:'iphone-18-pro', name:'iPhone 18 Pro', brand:'Apple', collection:'iPhone', tag:'Featured', image:'images/apple-iphone18-pro-colours.jpg', description:'Ask our team for the available colours, storage and current price.'},
   {
     id: "iphone-17-pro-max",
     name: "iPhone 17 Pro Max",
@@ -524,7 +526,7 @@ const menuToggle = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector("#navMenu");
 
 function whatsappUrl(productName) {
-  const text = `Hello Okey Mobile, I am interested in the ${productName}. Please confirm today's price, available condition, storage and colours.`;
+  const text = `Hello IVYN Communications, I am interested in the ${productName}. Please confirm today's price, available condition, storage and colours.`;
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 }
 
@@ -547,7 +549,7 @@ function productCard(product) {
   return `
     <article class="product-card" data-product-id="${product.id}" tabindex="0" role="button" aria-label="View ${product.name} details">
       <div class="product-media">
-        <img class="${product.image.includes("images/classic/") ? "product-image-contain" : ""}" src="${product.image}" alt="${product.name} available from Okey Mobile" loading="lazy">
+        <img class="${product.image.includes("images/classic/") ? "product-image-contain" : ""}" src="${product.image}" alt="${product.name} product image" loading="lazy">
         <span class="product-tag">${product.tag}</span>
       </div>
       <div class="product-body">
@@ -566,7 +568,7 @@ function renderProducts() {
   const matches = filteredProducts();
   const visibleProducts = matches.slice(0, state.visible);
 
-  resultsCount.textContent = `${matches.length} device${matches.length === 1 ? "" : "s"} available to enquire about`;
+  resultsCount.textContent = `${matches.length} device${matches.length === 1 ? "" : "s"} matching your search`;
   productGrid.innerHTML = visibleProducts.length
     ? visibleProducts.map(productCard).join("")
     : `<p class="empty-state">No matching device found. Try another search or ask us on WhatsApp.</p>`;
@@ -602,6 +604,14 @@ function openProduct(id) {
   const image = document.querySelector("#dialogImage");
   image.src = product.image;
   image.alt = product.name;
+  const groups = {"images/11":["images/11-1.jpeg","images/11-2.jpeg","images/11-3.jpeg"],"images/11pro":["images/11pro-1.jpeg","images/11pro-2.jpeg","images/11pro-3.jpeg"],"images/11promax":["images/11promax-1.jpeg","images/11promax-2.jpeg","images/11promax-3.jpeg"],"images/12":["images/12-2.jpeg","images/12-3.jpeg"],"images/12pro":["images/12pro-1.jpeg","images/12pro-2.jpeg","images/12pro-3.jpeg"],"images/12promax":["images/12promax-1.jpeg","images/12promax-2.jpeg","images/12promax-3.jpeg"],"images/13":["images/13-1.jpeg","images/13-2.jpeg","images/13-3.jpeg"],"images/13pro":["images/13pro-1.jpeg","images/13pro-2.jpeg","images/13pro-3.jpeg"],"images/13promax":["images/13promax-1.jpeg","images/13promax-2.jpeg","images/13promax-3.jpeg"],"images/14":["images/14-1.jpeg","images/14-2.jpeg","images/14-3.jpeg"],"images/14pro":["images/14pro-1.jpeg","images/14pro-2.jpeg","images/14pro-3.jpeg"],"images/14promax":["images/14promax-1.jpeg","images/14promax-2.jpeg","images/14promax-3.jpeg"],"images/15":["images/15-1.jpeg","images/15-2.jpeg","images/15-3.jpeg"],"images/15pro":["images/15pro-1.jpeg","images/15pro-2.jpeg","images/15pro-3.jpeg"],"images/15promax":["images/15promax-1.jpeg","images/15promax-2.jpeg","images/15promax-3.jpeg"],"images/16":["images/16-1.jpg","images/16-2.jpg","images/16-3.jpg"],"images/16plus":["images/16plus-1.jpg","images/16plus-2.png","images/16plus-3.jpg"],"images/16pro":["images/16pro-1.jpg","images/16pro-2.jpg","images/16pro-3.jpg"],"images/16promax":["images/16promax-1.jpg","images/16promax-2.jpg","images/16promax-3.jpg"],"images/17":["images/17-1.jpg","images/17-2.jpg","images/17-3.jpg"],"images/17air":["images/17air-1.jpg","images/17air-2.jpg","images/17air-3.jpg"],"images/17pro":["images/17pro-1.jpg","images/17pro-2.jpg","images/17pro-3.jpg"],"images/17promax":["images/17promax-1.jpg","images/17promax-2.jpg"]};
+  const key = product.image.replace(/-[123]\.(jpe?g|png)$/i,'');
+  const alternatives = groups[key] || [product.image];
+  const gallery = document.querySelector('#dialogGallery');
+  gallery.replaceChildren();
+  if(alternatives.length>1) alternatives.forEach((src,i)=>{
+    const btn=document.createElement('button');btn.type='button';btn.setAttribute('aria-label','View photo '+(i+1));btn.setAttribute('aria-pressed',String(src===product.image));const img=document.createElement('img');img.src=src;img.alt='';btn.append(img);btn.addEventListener('click',()=>{image.src=src;gallery.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))});gallery.append(btn);
+  });
   document.querySelector("#dialogBrand").textContent = `${product.brand} · ${product.collection}`;
   document.querySelector("#dialogTitle").textContent = product.name;
   document.querySelector("#dialogDescription").textContent = product.description;

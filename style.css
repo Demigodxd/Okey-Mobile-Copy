@@ -1,11 +1,11 @@
 :root {
   --ink: #081940;
   --ink-2: #102653;
-  --paper: #f7f8fd;
-  --paper-2: #eaedf9;
+  --paper: #faf9f5;
+  --paper-2: #eeeae2;
   --white: #fff;
-  --gold: #ff962d;
-  --gold-light: #ffc177;
+  --gold: #c9a24b;
+  --gold-light: #f6d88d;
   --green: #20b96b;
   --muted: #6e706f;
   --line: rgba(10, 11, 13, .13);
@@ -90,7 +90,7 @@ p, h1, h2, h3 { margin-top: 0; }
 }
 .brand-copy { display: grid; line-height: 1.1; }
 .brand-copy strong { font-size: 1.15rem; }
-.brand-copy small { margin-top: 4px; color: #924000; font-size: .68rem; font-weight: 700; }
+.brand-copy small { margin-top: 4px; color: #806016; font-size: .68rem; font-weight: 700; }
 .nav-menu { display: flex; align-items: center; gap: 30px; }
 .nav-menu a { position: relative; color: #3f4142; font-size: .88rem; font-weight: 600; }
 .nav-menu a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -7px; height: 1px; background: var(--ink); transition: right .25s ease; }
@@ -155,7 +155,7 @@ p, h1, h2, h3 { margin-top: 0; }
 .button-primary:hover { background: #15346e; box-shadow: 0 18px 36px rgba(0,0,0,.2); }
 .button-secondary { border: 1px solid var(--line); background: rgba(255,255,255,.58); }
 .button-secondary:hover { background: var(--white); }
-.button-gold { color: var(--ink); background: linear-gradient(135deg, var(--gold-light), var(--gold)); box-shadow: 0 16px 36px rgba(255,150,45,.25); }
+.button-gold { color: var(--ink); background: linear-gradient(135deg, var(--gold-light), var(--gold)); box-shadow: 0 16px 36px rgba(201,162,75,.25); }
 .hero-trust { margin-top: 42px; padding-top: 28px; display: flex; gap: 38px; border-top: 1px solid var(--line); }
 .hero-trust > div { display: flex; align-items: center; gap: 11px; }
 .hero-trust svg { width: 22px; fill: none; stroke: var(--gold); stroke-width: 1.5; }
@@ -170,7 +170,7 @@ p, h1, h2, h3 { margin-top: 0; }
   isolation: isolate;
   color: #fff;
   background:
-    radial-gradient(circle at 19% 12%, rgba(255,150,45,.32), transparent 26%),
+    radial-gradient(circle at 19% 12%, rgba(201,162,75,.32), transparent 26%),
     radial-gradient(circle at 85% 85%, rgba(79,93,128,.32), transparent 30%),
     #11100d;
   box-shadow: var(--shadow);
@@ -312,7 +312,7 @@ p, h1, h2, h3 { margin-top: 0; }
 
 .final-cta { position: relative; margin-bottom: clamp(75px, 8vw, 120px); padding: clamp(58px, 8vw, 104px); overflow: hidden; border-radius: 38px; color: #fff; background: #081940; isolation: isolate; }
 .final-cta::before { content: "C"; position: absolute; z-index: -1; right: 2%; top: -42%; color: rgba(255,255,255,.025); font-family: var(--font-display); font-size: 38rem; font-weight: 800; line-height: 1; }
-.cta-glow { position: absolute; z-index: -1; left: -8%; bottom: -65%; width: 520px; height: 520px; border-radius: 50%; background: rgba(255,150,45,.19); filter: blur(4px); }
+.cta-glow { position: absolute; z-index: -1; left: -8%; bottom: -65%; width: 520px; height: 520px; border-radius: 50%; background: rgba(201,162,75,.19); filter: blur(4px); }
 .kicker.light { color: rgba(255,255,255,.5); }
 .final-cta h2 { max-width: 880px; margin-bottom: 24px; font-family: var(--font-display); font-size: clamp(3rem, 6.4vw, 6.4rem); font-weight: 700; letter-spacing: -.08em; line-height: .94; }
 .final-cta > p:not(.kicker) { max-width: 550px; margin-bottom: 32px; color: rgba(255,255,255,.6); }
@@ -477,3 +477,11 @@ p, h1, h2, h3 { margin-top: 0; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* IVYN Communications — navy, champagne gold and ivory identity */
+:root{--ink:#071630;--ink-2:#102747;--paper:#faf9f5;--gold:#b99139;--gold-light:#f1d489;--line:rgba(7,22,48,.13)}
+body{background:#faf9f5}.announcement{background:#071630;color:#f2d48c;font-size:.69rem}
+.site-header{background:rgba(255,255,255,.96)}.nav{min-height:86px}.brand-mark{border:1px solid #dfd0ac;border-radius:50%;padding:0;box-shadow:none;width:60px;height:60px}.brand-copy strong{font-family:var(--font-display);font-size:1.65rem;letter-spacing:.12em;line-height:1}.brand-copy small{color:#856525;font-size:.56rem;letter-spacing:.08em;font-weight:800}
+.header-cta{background:#071630;color:white;border-color:#071630}.header-cta:hover{background:#193858}.section{padding-block:clamp(50px,6vw,92px)}.hero{width:min(1340px,calc(100% - 48px));min-height:0;margin:20px auto 0;padding:clamp(24px,4vw,58px);border:1px solid #dcd2b8;border-radius:30px;background:linear-gradient(115deg,#fff 0%,#f9f4e8 61%,#eae3d0 100%);gap:clamp(24px,3vw,58px);grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)}.hero h1{font-size:clamp(3.7rem,6.4vw,6.6rem);line-height:.96;letter-spacing:-.07em;color:#071630}.hero h1 em{color:#9a7426}.hero-copy{padding:12px 0}.hero-lead{font-size:1rem;max-width:490px;color:#495568}.hero-showcase{min-height:510px;border-radius:24px;background:radial-gradient(ellipse at 55% 50%,#35496d,#09172e 65%);box-shadow:0 20px 45px #07163026}.hero-product{border-color:#e6cf91}.main-product{inset:58px 52px 60px}.hero-product img{object-fit:contain;background:#fff}.mini-product{width:130px;height:165px}.hero-orbit{border-color:#d5b46633}.hero-trust{margin-top:26px;padding-top:24px}.button-primary{background:#071630}.button-secondary{background:#fff}.button-gold{background:#f2d48c;color:#071630}.service-strip{margin-top:20px;background:#071630;color:#fff}.service-track{animation:none;justify-content:center;flex-wrap:wrap;gap:22px;padding:14px 18px}.service-track b{color:#d8b86c}.shop{background:transparent}.product-card{border-radius:18px;background:#fff;border:1px solid #e5e0d6;box-shadow:0 5px 15px #07163006}.product-card:hover{border-color:#b99139;box-shadow:0 12px 28px #07163015}.product-media{background:#f7f7f6}.product-media img{object-fit:contain;padding:12px;background:white}.product-tag{background:#071630;color:#fff}.product-footer span{font-weight:800;color:#916c20}.product-footer button{background:#071630;color:#fff}.filter.active{background:#071630;color:white}.section-head h2,.visit-copy h2,.sourcing-copy h2,.faq-intro h2{letter-spacing:-.055em;line-height:1.03;font-size:clamp(2.3rem,4.5vw,4.2rem)}.collection-card{border-radius:24px}.store-figure{background:linear-gradient(145deg,#f9f6ee,#eae0c9);min-height:460px}.store-figure img{object-fit:contain;border-radius:0;width:min(100%,330px)}.store-figure figcaption{background:#071630}.iphone18-banner{margin-top:12px;margin-bottom:40px;border-color:#b89a5a;background:linear-gradient(120deg,#071630,#182f4d)}.iphone18-copy h2 span{color:#f1d489}.iphone18-eyebrow{color:#e9ce8d}.iphone18-order{background:#f1d489;color:#071630}.iphone18-visual{background:#070e1e}.iphone18-view[aria-pressed=true]{background:#233b59;border-color:#f1d489}.dialog-image{display:flex;flex-direction:column;justify-content:center;background:#fff;padding:16px;min-height:0}.dialog-image>img{height:350px;max-height:54vh;object-fit:contain}.dialog-gallery{display:flex;gap:8px;justify-content:center;padding:10px}.dialog-gallery button{width:62px;height:62px;padding:4px;border:1px solid #ddd;border-radius:9px;background:white;cursor:pointer}.dialog-gallery button[aria-pressed=true]{border:2px solid #b99139}.dialog-gallery img{height:100%;object-fit:contain}.reveal{opacity:1;transform:none}.footer-brand .brand-copy small{color:#e9cc8c}.final-cta::before{content:"IVYN"}
+@media(max-width:860px){.nav{min-height:72px}.brand-mark{width:48px;height:48px}.hero{width:calc(100% - 28px);padding:28px;grid-template-columns:1fr;gap:24px}.hero h1{font-size:clamp(3.4rem,10vw,5.5rem)}.hero-showcase{min-height:480px}.main-product{inset:52px 50px 60px}.mini-product{width:120px;height:150px}.service-track{gap:12px;font-size:.67rem}.collection-grid{grid-template-columns:1fr 1fr}.collection-card:first-child{grid-column:auto}}
+@media(max-width:600px){.hero{margin-top:12px;width:calc(100% - 20px);padding:24px 18px;border-radius:22px;gap:20px}.hero h1{font-size:clamp(2.9rem,12.5vw,4.2rem);margin-bottom:16px}.hero-lead{font-size:.9rem;margin-bottom:20px}.hero-actions{gap:8px}.hero-actions .button{min-height:45px}.hero-trust{margin-top:20px;padding-top:16px}.hero-showcase{min-height:345px}.main-product{inset:42px 36px 49px}.mini-product{width:88px;height:108px;border-width:3px}.mini-one{left:6px;bottom:20px}.mini-two{right:6px;top:34px}.showcase-label{top:15px;left:16px;font-size:.58rem}.availability-pill{bottom:9px;right:8px;font-size:.58rem}.service-track{gap:9px;font-size:.59rem;padding:12px}.section{padding-block:45px}.section-head h2,.visit-copy h2,.sourcing-copy h2,.faq-intro h2{font-size:clamp(2rem,9vw,3rem)}.collection-grid{grid-template-columns:1fr}.collection-card{min-height:300px}.product-body>p:not(.product-brand){display:none}.product-body h3{margin-bottom:10px;font-size:.9rem}.product-media img{padding:10px}.store-figure{min-height:340px}.dialog-image{height:auto;min-height:0}.dialog-image>img{height:220px}.dialog-grid{min-height:0}.dialog-copy{padding:25px 22px}.brand-copy strong{font-size:1.35rem}.brand-copy small{font-size:.52rem}.iphone18-art{height:270px}.iphone18-banner{margin-bottom:25px}}
