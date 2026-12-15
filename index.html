@@ -89,7 +89,7 @@
       <div class="hero-copy reveal">
         <p class="kicker"><span></span> IVYN Communications Ent. · Ikeja, Lagos</p>
         <h1 id="hero-title">Quality you<br>can <em>trust.</em></h1>
-        <p class="hero-lead">From the newest iPhones and Samsung flagships to Google Pixel, tablets, laptops and accessories—find the right device for your budget at our Computer Village outlet.</p>
+        <p class="hero-lead">Explore the latest iPhones, Galaxy flagships, Google Pixel and foldables — plus classic models for every budget. Find your next device at our Ikeja store.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#shop">Shop smartphones <span aria-hidden="true">→</span></a>
           <a class="button button-secondary" href="https://wa.me/2348037142256?text=Hello%20IVYN%20Communications%2C%20help%20me%20choose%20the%20right%20device%20for%20my%20budget." target="_blank" rel="noopener">Chat with our team</a>
@@ -130,39 +130,30 @@
 
     <section class="shop section" id="shop" aria-labelledby="shop-title">
       <div class="shell">
-        <div class="section-head shop-head reveal">
-          <div>
-            <p class="kicker"><span></span> Shop devices</p>
-            <h2 id="shop-title">Choose your next device.</h2>
-          </div>
-          <p>Prices and stock move quickly. Pick a model and WhatsApp us for today’s price, condition and available storage.</p>
+        <div class="section-head shop-head">
+          <div><p class="kicker"><span></span> Find the right phone</p><h2 id="shop-title">Shop by series.</h2></div>
+          <p>Explore every generation, from the latest flagships to great-value classics. Confirm today’s price, storage and condition directly with IVYN.</p>
         </div>
-
-        <div class="catalog-toolbar reveal">
+        <div class="series-nav" aria-label="Browse device ranges"><button class="series-tile" type="button" data-series="iphone-18"><span class="series-image"><img src="images/catalog/iphone-18-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 18 series</strong><small>2 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-17"><span class="series-image"><img src="images/catalog/iphone-17-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 17 series</strong><small>5 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-16"><span class="series-image"><img src="images/catalog/iphone-16-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 16 series</strong><small>5 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-15"><span class="series-image"><img src="images/catalog/iphone-15-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 15 series</strong><small>4 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-14"><span class="series-image"><img src="images/catalog/iphone-14-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 14 series</strong><small>4 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-13"><span class="series-image"><img src="images/catalog/iphone-13-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 13 series</strong><small>4 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-12"><span class="series-image"><img src="images/catalog/iphone-12-pro-max.webp" alt="" loading="lazy" decoding="async"></span><strong>iPhone 12 series</strong><small>4 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="iphone-11"><span class="series-image"><img src="images/catalog/iphone-11-pro-max.jpg" alt="" loading="lazy" decoding="async"></span><strong>iPhone 11 series</strong><small>3 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="pixel"><span class="series-image"><img src="images/catalog/pixel-11-pro.jpg" alt="" loading="lazy" decoding="async"></span><strong>Google Pixel</strong><small>20 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="samsung"><span class="series-image"><img src="images/catalog/galaxy-s26-ultra.jpg" alt="" loading="lazy" decoding="async"></span><strong>Samsung Galaxy</strong><small>43 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="foldables"><span class="series-image"><img src="images/products/samsung-galaxy-z-fold-7.jpeg" alt="" loading="lazy" decoding="async"></span><strong>Foldables</strong><small>18 models <span>↗</span></small></button>
+<button class="series-tile" type="button" data-series="classics"><span class="series-image"><img src="images/classic/iphone-xs-max.jpg" alt="" loading="lazy" decoding="async"></span><strong>Classic iPhones &amp; SE</strong><small>15 models <span>↗</span></small></button></div>
+        <div class="catalog-toolbar">
           <div class="filter-tabs" id="filterTabs" role="group" aria-label="Filter products by brand">
-            <button class="filter active" type="button" data-filter="All">All devices</button>
-            <button class="filter" type="button" data-filter="Samsung">Samsung</button>
-            <button class="filter" type="button" data-filter="Google">Google Pixel</button>
-            <button class="filter" type="button" data-filter="Apple">Apple</button>
-            <button class="filter" type="button" data-filter="Foldable">Foldables</button>
+            <button class="filter active" type="button" data-filter="All" aria-pressed="true">All devices</button><button class="filter" type="button" data-filter="Apple">iPhone</button><button class="filter" type="button" data-filter="Samsung">Samsung</button><button class="filter" type="button" data-filter="Google">Google Pixel</button><button class="filter" type="button" data-filter="Foldable">Foldables</button>
           </div>
-          <label class="catalog-search">
-            <span class="sr-only">Search devices</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-            <input id="searchInput" type="search" placeholder="Search a device" autocomplete="off">
-          </label>
+          <label class="catalog-search"><span class="sr-only">Search devices</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="searchInput" type="search" placeholder="Search model e.g. 13 Pro Max" autocomplete="off"></label>
         </div>
-
-        <div class="catalog-meta">
-          <p id="resultsCount" aria-live="polite">Loading devices…</p>
-          <span>Tap any device to see details</span>
-        </div>
-
-        <div class="product-grid" id="productGrid"></div>
-
-        <div class="load-more-wrap">
-          <button class="button button-secondary" id="loadMore" type="button">Show more devices <span aria-hidden="true">↓</span></button>
-        </div>
+        <div class="catalog-meta"><p id="resultsCount" aria-live="polite">Loading devices…</p><span>Tap any device for details and enquiries</span></div>
+        <div class="catalog-sections" id="productGrid"></div>
       </div>
     </section>
 
@@ -214,14 +205,7 @@
       <figure class="iphone18-visual">
         <img class="iphone18-art" id="iphone18-photo" src="images/apple-iphone18-pro-front-back.jpg" alt="burgundy iPhone 18 Pro and Pro Max image showing the front and back" width="653" height="915" fetchpriority="high">
         <figcaption class="iphone18-image-caption" id="iphone18-caption" aria-live="polite">iPhone 18 Pro &amp; Pro Max · Burgundy</figcaption>
-        <div class="iphone18-views" role="group" aria-label="Choose an iPhone 18 product view">
-          <button class="iphone18-view" type="button" aria-pressed="true" data-image="images/apple-iphone18-pro-front-back.jpg" data-alt="burgundy iPhone 18 Pro and Pro Max image showing the front and back" data-caption="iPhone 18 Pro &amp; Pro Max · Burgundy" data-width="653" data-height="915">
-            <img src="images/apple-iphone18-pro-front-back.jpg" alt="" width="40" height="40" loading="lazy">Front &amp; back
-          </button>
-          <button class="iphone18-view" type="button" aria-pressed="false" data-image="images/apple-iphone18-pro-colours.jpg" data-alt="iPhone 18 Pro colour lineup: black, silver, glacier and burgundy" data-caption="Black · Silver · Glacier · Burgundy" data-width="980" data-height="700">
-            <img src="images/apple-iphone18-pro-colours.jpg" alt="" width="40" height="40" loading="lazy">All four colours
-          </button>
-        </div>
+        
         <a class="iphone18-source" href="https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/" target="_blank" rel="noopener">Product image reference</a>
       </figure>
     </section>
@@ -336,7 +320,7 @@
   <dialog class="product-dialog" id="productDialog" aria-labelledby="dialogTitle">
     <button class="dialog-close" type="button" aria-label="Close product details">×</button>
     <div class="dialog-grid">
-      <div class="dialog-image"><img id="dialogImage" src="images/products/samsung-galaxy-z-fold-7.jpeg" alt="Selected product"><div id="dialogGallery" class="dialog-gallery" aria-label="Product photos"></div></div>
+      <div class="dialog-image"><img id="dialogImage" src="images/products/samsung-galaxy-z-fold-7.jpeg" alt="Selected product"></div>
       <div class="dialog-copy">
         <p class="dialog-brand" id="dialogBrand"></p>
         <h2 id="dialogTitle">Product details</h2>
@@ -348,23 +332,6 @@
     </div>
   </dialog>
 
-<script>
-(() => {
-  const banner = document.querySelector('.iphone18-banner');
-  if (!banner) return;
-  const photo = banner.querySelector('#iphone18-photo');
-  const caption = banner.querySelector('#iphone18-caption');
-  banner.querySelectorAll('.iphone18-view').forEach(button => {
-    button.addEventListener('click', () => {
-      photo.src = button.dataset.image;
-      photo.alt = button.dataset.alt;
-      photo.width = Number(button.dataset.width);
-      photo.height = Number(button.dataset.height);
-      caption.textContent = button.dataset.caption;
-      banner.querySelectorAll('.iphone18-view').forEach(view => view.setAttribute('aria-pressed', String(view === button)));
-    });
-  });
-})();
-</script>
+
 </body>
 </html>
