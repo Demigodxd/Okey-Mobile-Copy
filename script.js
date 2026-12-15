@@ -418,7 +418,12 @@ const products = [
     "collection": "iPhone",
     "tag": "Mini",
     "image": "https://media.ldlc.com/r1600/ld/products/00/05/94/22/LD0005942266.jpg",
-    "description": "Enquire about storage, colours, condition and current availability."
+    "description": "Compact 5.4-inch OLED display. Ask about 64GB, 128GB or 256GB storage, condition and current availability.",
+    "storage": [
+      "64GB",
+      "128GB",
+      "256GB"
+    ]
   },
   {
     "id": "iphone-11-pro-max",
@@ -636,11 +641,14 @@ const products = [
     "group": "pixel",
     "collection": "Pixel",
     "tag": "Pixel",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_4_jOSUlxw.width-800.format-webp.webp",
+    "image": "https://s3.us-east-1.amazonaws.com/product-image-bucket-prod-us/797233-Product-0-I-638753408405013977.jpg",
     "description": "Storage options to enquire about: 128GB, 256GB. Confirm condition and current availability.",
     "storage": [
       "128GB",
       "256GB"
+    ],
+    "fallback": [
+      "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_4_jOSUlxw.width-800.format-webp.webp"
     ]
   },
   {
